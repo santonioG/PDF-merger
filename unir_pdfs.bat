@@ -1,12 +1,4 @@
 @echo off
-echo ==========================
-echo UNIENDO PDFs...
-echo ==========================
-
-python unir-pdf.py
-
-echo.
-echo ==========================
-echo PROCESO TERMINADO
-echo ==========================
-pause
+REM Lanza la aplicacion Unir PDF sin ventana de consola.
+cd /d "%~dp0"
+start "" pythonw unir-pdf.py
